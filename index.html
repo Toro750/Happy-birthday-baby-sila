@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 21st Birthday My Love</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    color: white;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    box-sizing: border-box;
+    opacity: 0;
+    transform: translateX(100%);
+    transition: all 0.8s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2em;
+    max-width: 700px;
+    line-height: 1.6;
+}
+
+button {
+    margin-top: 40px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #ff4e88;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff2e6d;
+}
+
+.stars {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url('https://www.transparenttextures.com/patterns/stardust.png');
+    opacity: 0.3;
+    z-index: -1;
+}
+
+.cat {
+    font-size: 70px;
+    animation: float 2s ease-in-out infinite alternate;
+}
+
+@keyframes float {
+    from { transform: translateY(0px); }
+    to { transform: translateY(-15px); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="slide active">
+    <h1>To The Bravest Woman I Know</h1>
+    <p>
+        You are stronger than you realize.  
+        You have faced storms that most people would break under,  
+        yet you still carry kindness in your heart.  
+        Turning 21 today isn’t just about age —  
+        it’s about celebrating the fearless, resilient soul you are.
+    </p>
+    <button onclick="nextSlide()">Tap My Heart →</button>
+</div>
+
+<div class="slide">
+    <h1>You & The Sky 🌙</h1>
+    <p>
+        If the night sky ever searched for its brightest star,  
+        it would find you.  
+        The moon borrows its glow from your softness.  
+        And I…  
+        I found my universe in your eyes.
+        <br><br>
+        Loving you feels like watching the stars —
+        endless, calm, and magical.
+    </p>
+    <button onclick="nextSlide()">Continue ✨</button>
+</div>
+
+<div class="slide">
+    <div class="cat">🐱🎂</div>
+    <h1>Happy 21st Birthday My Love</h1>
+    <p>
+        May this year wrap you in warmth,  
+        protect your heart,  
+        and bring you peace you truly deserve.  
+        May your smile grow brighter,  
+        your dreams bigger,  
+        and your heart lighter.
+        <br><br>
+        Today is about you —  
+        the softest, cutest, strongest soul.
+    </p>
+    <button onclick="nextSlide()">One Last Thing 💖</button>
+</div>
+
+<div class="slide">
+    <h1>I Love You.</h1>
+    <p>
+        Not just in happy moments.  
+        Not just in easy times.  
+        But in every version of you.  
+        Every mood. Every fear. Every dream.
+        <br><br>
+        If I had to choose again,  
+        I would still choose you.  
+        Every time. Every lifetime.
+        <br><br>
+        Happy Birthday, my 21-year-old miracle.
+    </p>
+</div>
+
+<script>
+let slides = document.querySelectorAll(".slide");
+let current = 0;
+
+function nextSlide() {
+    slides[current].classList.remove("active");
+    current++;
+    if(current >= slides.length) current = slides.length - 1;
+    slides[current].classList.add("active");
+}
+</script>
+
+</body>
+</html>
